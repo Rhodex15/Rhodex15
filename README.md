@@ -1,4 +1,4 @@
-# Hi, I'm Rhodex 👋 just kidding my real name is Oluwatomisin Rhodes
+# Hi, I'm Rhodex15 👋
  
 ### 🧑‍💻 Who am I?
 I'm a self-taught full-stack developer in training, based in Lagos, Nigeria. I got into programming through Python and made a deliberate choice to go all-in on full-stack development — learning through structured self-study and real, practical projects rather than shortcuts.
