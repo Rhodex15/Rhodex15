@@ -2,7 +2,9 @@
 
 ## 🧑‍💻 Who am I?
 
-I'm a self-taught full-stack developer based in Lagos, Nigeria. I got into programming through Python in secondary school, then went all-in on web development, learning through structured self-study and real projects rather than shortcuts. I'm fluent in English and French, and I've done an internship with a tech company in Togo.
+I'm a self-taught full-stack developer based in Lagos, Nigeria. I got into programming through Python in secondary school, then went all-in on web development, learning through structured self-study and real projects rather than shortcuts. 
+* Fun fact:
+I'm fluent in English and French.
 
 ## 🚧 What am I currently working on?
 
